@@ -50,3 +50,5 @@ next-env.d.ts
 
 # keep the example env file
 !.env.example
+
+.claude/settings.local.json
